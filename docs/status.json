@@ -1,9 +1,30 @@
 {
-  "last_run": "2026-12-07 12:36 UTC",
+  "last_run": "2026-12-08 13:55 UTC",
   "status": "failed",
-  "title": "Sick Song - Nursery Rhymes",
+  "title": "Who's in the Egg? | Surprise Eggs Song with Baby Animals | Kids Funny Songs",
   "youtube_url": "",
   "history": [
+    {
+      "last_run": "2026-12-08 13:55 UTC",
+      "status": "failed",
+      "title": "Who's in the Egg? | Surprise Eggs Song with Baby Animals | Kids Funny Songs",
+      "youtube_url": "",
+      "error": "Could not download video \u2014 skipping"
+    },
+    {
+      "last_run": "2026-12-08 13:55 UTC",
+      "status": "failed",
+      "title": "\ud83d\udc96\ud83c\udfb6 Little Toys, Big Smiles! A Sharing Song #kidssongs",
+      "youtube_url": "",
+      "error": "Could not download video \u2014 skipping"
+    },
+    {
+      "last_run": "2026-12-08 13:55 UTC",
+      "status": "failed",
+      "title": "Learning Vowels and Colors Fun Way\u2728\ud83c\udf08 #shorts #kidslearning #kids #preschool",
+      "youtube_url": "",
+      "error": "Could not download video \u2014 skipping"
+    },
     {
       "last_run": "2026-12-07 12:36 UTC",
       "status": "failed",
@@ -188,27 +209,6 @@
     },
     {
       "last_run": "2026-11-22 10:40 UTC",
-      "status": "failed",
-      "title": "ABC Song with Fruits and Veggies Forming Letters | Kids Learning! #abcd #youtubeshorts",
-      "youtube_url": "",
-      "error": "Could not download video \u2014 skipping"
-    },
-    {
-      "last_run": "2026-11-21 10:37 UTC",
-      "status": "failed",
-      "title": "Fun Rhyming Words for Kids! \ud83d\ude0d | LOW \u2022 SLOW \u2022 NEAT \u2022 SWEET | Adi Connection #shorts",
-      "youtube_url": "",
-      "error": "Could not download video \u2014 skipping"
-    },
-    {
-      "last_run": "2026-11-21 10:37 UTC",
-      "status": "failed",
-      "title": "The Alphabet Bus\ud83d\ude8c | EP218 | \ud83d\udd24 ABC Song for Kids | Wheels on the Bus | Bebefinn Nursery Rhymes",
-      "youtube_url": "",
-      "error": "Could not download video \u2014 skipping"
-    },
-    {
-      "last_run": "2026-11-21 10:37 UTC",
       "status": "failed",
       "title": "ABC Song with Fruits and Veggies Forming Letters | Kids Learning! #abcd #youtubeshorts",
       "youtube_url": "",
