@@ -1,9 +1,30 @@
 {
-  "last_run": "2026-12-13 16:59 UTC",
+  "last_run": "2026-12-14 18:26 UTC",
   "status": "failed",
-  "title": "\ud83c\uddec\ud83c\udde7 Learn to Sing the Musical Scale with Bobby and Lucy #kids #music #song #education #preschool",
+  "title": "Baby Loves to Share | Sharing is Caring | Good Habits | Yes! Neo #shorts",
   "youtube_url": "",
   "history": [
+    {
+      "last_run": "2026-12-14 18:26 UTC",
+      "status": "failed",
+      "title": "Baby Loves to Share | Sharing is Caring | Good Habits | Yes! Neo #shorts",
+      "youtube_url": "",
+      "error": "Could not download video \u2014 skipping"
+    },
+    {
+      "last_run": "2026-12-14 18:26 UTC",
+      "status": "failed",
+      "title": "This Is The Way We Brush Our Teeth | Morning Routine Song | Kids Funny Songs",
+      "youtube_url": "",
+      "error": "Could not download video \u2014 skipping"
+    },
+    {
+      "last_run": "2026-12-14 18:26 UTC",
+      "status": "failed",
+      "title": "Good Habits Song with Lily & Eric | Bouncy Beats Nursery Rhymes",
+      "youtube_url": "",
+      "error": "Could not download video \u2014 skipping"
+    },
     {
       "last_run": "2026-12-13 16:59 UTC",
       "status": "failed",
@@ -190,27 +211,6 @@
       "last_run": "2026-12-05 11:28 UTC",
       "status": "failed",
       "title": "Learning Vowels and Colors Fun Way\u2728\ud83c\udf08 #shorts #kidslearning #kids #preschool",
-      "youtube_url": "",
-      "error": "Could not download video \u2014 skipping"
-    },
-    {
-      "last_run": "2026-12-04 03:52 UTC",
-      "status": "failed",
-      "title": "Da Moose Da Moose | LiaChaCha #kidssongs #shorts",
-      "youtube_url": "",
-      "error": "Could not download video \u2014 skipping"
-    },
-    {
-      "last_run": "2026-12-04 03:52 UTC",
-      "status": "failed",
-      "title": "Johny Johny Yes Papa (Sharing is Caring) + Wheels On The Bus - Kids Songs LooLoo Kids",
-      "youtube_url": "",
-      "error": "Could not download video \u2014 skipping"
-    },
-    {
-      "last_run": "2026-12-04 03:52 UTC",
-      "status": "failed",
-      "title": "\ud83d\udc96\ud83c\udfb6 Little Toys, Big Smiles! A Sharing Song #kidssongs",
       "youtube_url": "",
       "error": "Could not download video \u2014 skipping"
     }
